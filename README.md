@@ -6,8 +6,43 @@
 |---|---|
 |[mod/](mod/) 与 [pgst_mcp/](pgst_mcp/)|实机 v6 桥接及 stdio 工具|
 |[sim99/](sim99/README.md)|独立的 99 连战模拟器，支持同一组 MCP 工具和 Python 批量接口|
+|[runner/](runner/README.md)|唯一选定的 99 连战策略、实机执行器和离线评测|
+|[training/](training/README.md) 与 [checkpoint/](checkpoint/)|训练输入、重建脚本和单一正式权重包|
 
 只做离线模拟可直接看[模拟器用法](sim99/README.md)，无需安装游戏或 UE4SS。
+
+## 获取正式权重
+
+只有 `checkpoint/guarded.pgst` 由 [Git LFS](https://git-lfs.com/) 管理。训练代码、训练输入和模拟器都保存在普通 Git 中。运行自动挑战或基准测试前，请先安装 Git LFS。已有克隆可在仓库根目录从第三行开始执行。
+
+```powershell
+git clone https://github.com/ElgoogUdiab/PGST_auto.git
+Set-Location PGST_auto
+git lfs install --local
+git lfs pull --include="checkpoint/guarded.pgst"
+py -3.12 -X utf8 -B -S -m runner.weights
+```
+
+完整权重为 89,417,180 字节。若下载的 ZIP 中只有一份以 `version https://git-lfs.github.com/spec/v1` 开头的文本，请用上面的 Git 克隆方式获取权重。只运行实机 MCP、模拟器或从训练输入重建参数时，无需下载该文件。
+
+## 快速试跑
+
+只用 Python 3.12 即可从新局开始跑完整的离线执行器。以下命令从仓库根目录执行。
+
+```powershell
+py -3.12 -X utf8 -B -S -m runner simulate --seed 158000001
+```
+
+使用 [runner/](runner/README.md) 里的同一套策略，模拟时也要逐次确认酒单、技能、选杯和局间购买。首次推理会在本机读取 [checkpoint/guarded.pgst](checkpoint/guarded.pgst)。运行时不需要 GPU 或 NumPy。若要逐步核对完整权重，可运行 `py -3.12 -X utf8 -B -S -m runner.weights`。
+
+完成下方安装后，进入新的或已有的 99 连战，在稳定的酒单上先预览下一步。第二条命令授权执行器推进游戏、花费游戏金币和使用蜡烛。它不会启动游戏，也不会从主菜单开启新存档。
+
+```powershell
+.\.venv\Scripts\python.exe -X utf8 -m runner live --game-root $env:PGST_GAME_ROOT
+.\.venv\Scripts\python.exe -X utf8 -m runner live --game-root $env:PGST_GAME_ROOT --play
+```
+
+[执行和评测说明](runner/README.md)包含中途接续、可选只读备份、基准口径及已知限制。[训练说明](training/README.md)提供普通 CPU 训练、GPU 复现和打包方法。
 
 ## 安装实机桥接
 
