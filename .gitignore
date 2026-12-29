@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.pytest_cache/
+.ruff_cache/
+.idea/
+.vscode/
+*.log
+*.sav
+*.sav.*
+logs/
+recovery/
+local/
+*.dll
+*.exe
+*.zip
