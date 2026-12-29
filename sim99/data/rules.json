@@ -1,0 +1,4083 @@
+{
+ "version": 1,
+ "constants": {
+  "bonus": 5,
+  "challenge": 300,
+  "denominator": 5,
+  "discard": 20,
+  "floor": 60,
+  "gauge": 3,
+  "hard": {
+   "foe": 1.5,
+   "reroll": 1,
+   "rule_cost": 1,
+   "shop": 1,
+   "skill_cost": 1,
+   "special": 1,
+   "xp": 1
+  },
+  "initial": 100,
+  "limit": 14,
+  "margin": 10,
+  "max_coins": 999,
+  "max_limit": 99,
+  "max_player": 0,
+  "per_kind": 10,
+  "searches": 4,
+  "start": 3,
+  "strong": 50,
+  "trip": 0.5,
+  "trip_after": 0.05000000074505806,
+  "trip_ending": 5,
+  "weak": 50
+ },
+ "levels": [
+  {
+   "xp": 0,
+   "hard": 0,
+   "limit": 15,
+   "start": 0,
+   "hand": 2,
+   "lp": 0,
+   "slots": 3,
+   "variety": 7
+  },
+  {
+   "xp": 30,
+   "hard": 33,
+   "limit": 16,
+   "start": 0,
+   "hand": 3,
+   "lp": 0,
+   "slots": 3,
+   "variety": 7
+  },
+  {
+   "xp": 33,
+   "hard": 38,
+   "limit": 17,
+   "start": 0,
+   "hand": 3,
+   "lp": 1,
+   "slots": 3,
+   "variety": 7
+  },
+  {
+   "xp": 37,
+   "hard": 44,
+   "limit": 18,
+   "start": 0,
+   "hand": 3,
+   "lp": 1,
+   "slots": 3,
+   "variety": 7
+  },
+  {
+   "xp": 41,
+   "hard": 50,
+   "limit": 19,
+   "start": 0,
+   "hand": 3,
+   "lp": 1,
+   "slots": 4,
+   "variety": 7
+  },
+  {
+   "xp": 45,
+   "hard": 57,
+   "limit": 20,
+   "start": 1,
+   "hand": 4,
+   "lp": 2,
+   "slots": 4,
+   "variety": 7
+  },
+  {
+   "xp": 50,
+   "hard": 64,
+   "limit": 21,
+   "start": 1,
+   "hand": 4,
+   "lp": 2,
+   "slots": 4,
+   "variety": 7
+  },
+  {
+   "xp": 54,
+   "hard": 71,
+   "limit": 22,
+   "start": 1,
+   "hand": 4,
+   "lp": 2,
+   "slots": 4,
+   "variety": 10
+  },
+  {
+   "xp": 59,
+   "hard": 79,
+   "limit": 23,
+   "start": 1,
+   "hand": 4,
+   "lp": 2,
+   "slots": 4,
+   "variety": 10
+  },
+  {
+   "xp": 64,
+   "hard": 87,
+   "limit": 24,
+   "start": 1,
+   "hand": 4,
+   "lp": 3,
+   "slots": 5,
+   "variety": 10
+  },
+  {
+   "xp": 69,
+   "hard": 96,
+   "limit": 25,
+   "start": 1,
+   "hand": 5,
+   "lp": 3,
+   "slots": 5,
+   "variety": 10
+  },
+  {
+   "xp": 75,
+   "hard": 105,
+   "limit": 26,
+   "start": 1,
+   "hand": 5,
+   "lp": 3,
+   "slots": 5,
+   "variety": 10
+  },
+  {
+   "xp": 80,
+   "hard": 114,
+   "limit": 27,
+   "start": 1,
+   "hand": 5,
+   "lp": 3,
+   "slots": 5,
+   "variety": 10
+  },
+  {
+   "xp": 86,
+   "hard": 124,
+   "limit": 28,
+   "start": 1,
+   "hand": 5,
+   "lp": 3,
+   "slots": 5,
+   "variety": 10
+  },
+  {
+   "xp": 92,
+   "hard": 134,
+   "limit": 29,
+   "start": 2,
+   "hand": 5,
+   "lp": 3,
+   "slots": 6,
+   "variety": 13
+  },
+  {
+   "xp": 98,
+   "hard": 145,
+   "limit": 30,
+   "start": 2,
+   "hand": 6,
+   "lp": 3,
+   "slots": 6,
+   "variety": 13
+  },
+  {
+   "xp": 105,
+   "hard": 156,
+   "limit": 31,
+   "start": 2,
+   "hand": 6,
+   "lp": 3,
+   "slots": 6,
+   "variety": 13
+  },
+  {
+   "xp": 111,
+   "hard": 167,
+   "limit": 32,
+   "start": 2,
+   "hand": 6,
+   "lp": 3,
+   "slots": 6,
+   "variety": 13
+  },
+  {
+   "xp": 118,
+   "hard": 179,
+   "limit": 33,
+   "start": 2,
+   "hand": 6,
+   "lp": 3,
+   "slots": 6,
+   "variety": 13
+  },
+  {
+   "xp": 125,
+   "hard": 191,
+   "limit": 34,
+   "start": 2,
+   "hand": 7,
+   "lp": 3,
+   "slots": 7,
+   "variety": 13
+  }
+ ],
+ "rounds": [
+  {
+   "internal": 1,
+   "fam": 1,
+   "goal": 6,
+   "reroll": 0,
+   "price": 50,
+   "limit": 9
+  },
+  {
+   "internal": 1,
+   "fam": 1,
+   "goal": 7,
+   "reroll": 0,
+   "price": 50,
+   "limit": 10
+  },
+  {
+   "internal": 1,
+   "fam": 1,
+   "goal": 8,
+   "reroll": 0,
+   "price": 50,
+   "limit": 12
+  },
+  {
+   "internal": 1,
+   "fam": 1,
+   "goal": 9,
+   "reroll": 0,
+   "price": 50,
+   "limit": 13
+  },
+  {
+   "internal": 1,
+   "fam": 1,
+   "goal": 10,
+   "reroll": 0,
+   "price": 50,
+   "limit": 15
+  },
+  {
+   "internal": 1,
+   "fam": 1,
+   "goal": 11,
+   "reroll": 0,
+   "price": 50,
+   "limit": 16
+  },
+  {
+   "internal": 1,
+   "fam": 1,
+   "goal": 12,
+   "reroll": 0,
+   "price": 50,
+   "limit": 18
+  },
+  {
+   "internal": 1,
+   "fam": 1,
+   "goal": 13,
+   "reroll": 0,
+   "price": 50,
+   "limit": 19
+  },
+  {
+   "internal": 2,
+   "fam": 1,
+   "goal": 23,
+   "reroll": 0,
+   "price": 50,
+   "limit": 34
+  },
+  {
+   "internal": 2,
+   "fam": 1,
+   "goal": 24,
+   "reroll": 0,
+   "price": 50,
+   "limit": 36
+  },
+  {
+   "internal": 2,
+   "fam": 1,
+   "goal": 25,
+   "reroll": 60,
+   "price": 60,
+   "limit": 37
+  },
+  {
+   "internal": 2,
+   "fam": 1,
+   "goal": 26,
+   "reroll": 60,
+   "price": 60,
+   "limit": 39
+  },
+  {
+   "internal": 2,
+   "fam": 1,
+   "goal": 27,
+   "reroll": 60,
+   "price": 60,
+   "limit": 40
+  },
+  {
+   "internal": 2,
+   "fam": 1,
+   "goal": 28,
+   "reroll": 60,
+   "price": 60,
+   "limit": 42
+  },
+  {
+   "internal": 2,
+   "fam": 1,
+   "goal": 29,
+   "reroll": 60,
+   "price": 60,
+   "limit": 43
+  },
+  {
+   "internal": 2,
+   "fam": 1,
+   "goal": 30,
+   "reroll": 60,
+   "price": 60,
+   "limit": 45
+  },
+  {
+   "internal": 2,
+   "fam": 1,
+   "goal": 31,
+   "reroll": 60,
+   "price": 60,
+   "limit": 46
+  },
+  {
+   "internal": 3,
+   "fam": 1,
+   "goal": 42,
+   "reroll": 60,
+   "price": 60,
+   "limit": 63
+  },
+  {
+   "internal": 3,
+   "fam": 1,
+   "goal": 43,
+   "reroll": 60,
+   "price": 60,
+   "limit": 64
+  },
+  {
+   "internal": 3,
+   "fam": 1,
+   "goal": 44,
+   "reroll": 60,
+   "price": 60,
+   "limit": 66
+  },
+  {
+   "internal": 3,
+   "fam": 1,
+   "goal": 45,
+   "reroll": 60,
+   "price": 60,
+   "limit": 67
+  },
+  {
+   "internal": 3,
+   "fam": 1,
+   "goal": 46,
+   "reroll": 60,
+   "price": 60,
+   "limit": 69
+  },
+  {
+   "internal": 3,
+   "fam": 1,
+   "goal": 47,
+   "reroll": 60,
+   "price": 60,
+   "limit": 70
+  },
+  {
+   "internal": 3,
+   "fam": 1,
+   "goal": 48,
+   "reroll": 60,
+   "price": 60,
+   "limit": 72
+  },
+  {
+   "internal": 3,
+   "fam": 1,
+   "goal": 49,
+   "reroll": 60,
+   "price": 60,
+   "limit": 73
+  },
+  {
+   "internal": 3,
+   "fam": 1,
+   "goal": 50,
+   "reroll": 60,
+   "price": 60,
+   "limit": 75
+  },
+  {
+   "internal": 4,
+   "fam": 2,
+   "goal": 62,
+   "reroll": 60,
+   "price": 60,
+   "limit": 93
+  },
+  {
+   "internal": 4,
+   "fam": 2,
+   "goal": 63,
+   "reroll": 60,
+   "price": 60,
+   "limit": 94
+  },
+  {
+   "internal": 4,
+   "fam": 2,
+   "goal": 64,
+   "reroll": 60,
+   "price": 60,
+   "limit": 96
+  },
+  {
+   "internal": 4,
+   "fam": 2,
+   "goal": 65,
+   "reroll": 60,
+   "price": 60,
+   "limit": 97
+  },
+  {
+   "internal": 4,
+   "fam": 2,
+   "goal": 66,
+   "reroll": 60,
+   "price": 60,
+   "limit": 99
+  },
+  {
+   "internal": 4,
+   "fam": 2,
+   "goal": 67,
+   "reroll": 60,
+   "price": 60,
+   "limit": 100
+  },
+  {
+   "internal": 4,
+   "fam": 2,
+   "goal": 68,
+   "reroll": 60,
+   "price": 60,
+   "limit": 102
+  },
+  {
+   "internal": 4,
+   "fam": 2,
+   "goal": 69,
+   "reroll": 60,
+   "price": 60,
+   "limit": 103
+  },
+  {
+   "internal": 4,
+   "fam": 2,
+   "goal": 70,
+   "reroll": 60,
+   "price": 60,
+   "limit": 105
+  },
+  {
+   "internal": 5,
+   "fam": 2,
+   "goal": 83,
+   "reroll": 60,
+   "price": 60,
+   "limit": 124
+  },
+  {
+   "internal": 5,
+   "fam": 2,
+   "goal": 84,
+   "reroll": 60,
+   "price": 60,
+   "limit": 126
+  },
+  {
+   "internal": 5,
+   "fam": 2,
+   "goal": 85,
+   "reroll": 60,
+   "price": 60,
+   "limit": 127
+  },
+  {
+   "internal": 5,
+   "fam": 2,
+   "goal": 86,
+   "reroll": 60,
+   "price": 60,
+   "limit": 129
+  },
+  {
+   "internal": 5,
+   "fam": 2,
+   "goal": 87,
+   "reroll": 60,
+   "price": 60,
+   "limit": 130
+  },
+  {
+   "internal": 5,
+   "fam": 2,
+   "goal": 88,
+   "reroll": 60,
+   "price": 60,
+   "limit": 132
+  },
+  {
+   "internal": 5,
+   "fam": 2,
+   "goal": 89,
+   "reroll": 60,
+   "price": 60,
+   "limit": 133
+  },
+  {
+   "internal": 5,
+   "fam": 2,
+   "goal": 90,
+   "reroll": 60,
+   "price": 60,
+   "limit": 135
+  },
+  {
+   "internal": 5,
+   "fam": 2,
+   "goal": 91,
+   "reroll": 60,
+   "price": 60,
+   "limit": 136
+  },
+  {
+   "internal": 6,
+   "fam": 2,
+   "goal": 105,
+   "reroll": 60,
+   "price": 60,
+   "limit": 157
+  },
+  {
+   "internal": 6,
+   "fam": 2,
+   "goal": 106,
+   "reroll": 60,
+   "price": 60,
+   "limit": 159
+  },
+  {
+   "internal": 6,
+   "fam": 2,
+   "goal": 107,
+   "reroll": 60,
+   "price": 60,
+   "limit": 160
+  },
+  {
+   "internal": 6,
+   "fam": 2,
+   "goal": 108,
+   "reroll": 60,
+   "price": 60,
+   "limit": 162
+  },
+  {
+   "internal": 6,
+   "fam": 2,
+   "goal": 109,
+   "reroll": 60,
+   "price": 60,
+   "limit": 163
+  },
+  {
+   "internal": 6,
+   "fam": 2,
+   "goal": 110,
+   "reroll": 60,
+   "price": 60,
+   "limit": 165
+  },
+  {
+   "internal": 6,
+   "fam": 2,
+   "goal": 111,
+   "reroll": 60,
+   "price": 60,
+   "limit": 166
+  },
+  {
+   "internal": 6,
+   "fam": 2,
+   "goal": 112,
+   "reroll": 60,
+   "price": 60,
+   "limit": 168
+  },
+  {
+   "internal": 6,
+   "fam": 2,
+   "goal": 113,
+   "reroll": 60,
+   "price": 60,
+   "limit": 169
+  },
+  {
+   "internal": 7,
+   "fam": 3,
+   "goal": 128,
+   "reroll": 60,
+   "price": 60,
+   "limit": 192
+  },
+  {
+   "internal": 7,
+   "fam": 3,
+   "goal": 129,
+   "reroll": 60,
+   "price": 60,
+   "limit": 193
+  },
+  {
+   "internal": 7,
+   "fam": 3,
+   "goal": 130,
+   "reroll": 60,
+   "price": 60,
+   "limit": 195
+  },
+  {
+   "internal": 7,
+   "fam": 3,
+   "goal": 131,
+   "reroll": 60,
+   "price": 60,
+   "limit": 196
+  },
+  {
+   "internal": 7,
+   "fam": 3,
+   "goal": 132,
+   "reroll": 60,
+   "price": 60,
+   "limit": 198
+  },
+  {
+   "internal": 7,
+   "fam": 3,
+   "goal": 133,
+   "reroll": 60,
+   "price": 60,
+   "limit": 199
+  },
+  {
+   "internal": 7,
+   "fam": 3,
+   "goal": 134,
+   "reroll": 60,
+   "price": 60,
+   "limit": 201
+  },
+  {
+   "internal": 7,
+   "fam": 3,
+   "goal": 135,
+   "reroll": 60,
+   "price": 60,
+   "limit": 202
+  },
+  {
+   "internal": 7,
+   "fam": 3,
+   "goal": 136,
+   "reroll": 60,
+   "price": 60,
+   "limit": 204
+  },
+  {
+   "internal": 8,
+   "fam": 3,
+   "goal": 152,
+   "reroll": 60,
+   "price": 60,
+   "limit": 228
+  },
+  {
+   "internal": 8,
+   "fam": 3,
+   "goal": 153,
+   "reroll": 60,
+   "price": 60,
+   "limit": 229
+  },
+  {
+   "internal": 8,
+   "fam": 3,
+   "goal": 154,
+   "reroll": 60,
+   "price": 60,
+   "limit": 231
+  },
+  {
+   "internal": 8,
+   "fam": 3,
+   "goal": 155,
+   "reroll": 60,
+   "price": 60,
+   "limit": 232
+  },
+  {
+   "internal": 8,
+   "fam": 3,
+   "goal": 156,
+   "reroll": 60,
+   "price": 60,
+   "limit": 234
+  },
+  {
+   "internal": 8,
+   "fam": 3,
+   "goal": 157,
+   "reroll": 60,
+   "price": 60,
+   "limit": 235
+  },
+  {
+   "internal": 8,
+   "fam": 3,
+   "goal": 158,
+   "reroll": 60,
+   "price": 60,
+   "limit": 237
+  },
+  {
+   "internal": 8,
+   "fam": 3,
+   "goal": 159,
+   "reroll": 60,
+   "price": 60,
+   "limit": 238
+  },
+  {
+   "internal": 8,
+   "fam": 3,
+   "goal": 160,
+   "reroll": 60,
+   "price": 60,
+   "limit": 240
+  },
+  {
+   "internal": 9,
+   "fam": 3,
+   "goal": 177,
+   "reroll": 60,
+   "price": 60,
+   "limit": 265
+  },
+  {
+   "internal": 9,
+   "fam": 3,
+   "goal": 178,
+   "reroll": 60,
+   "price": 60,
+   "limit": 267
+  },
+  {
+   "internal": 9,
+   "fam": 3,
+   "goal": 179,
+   "reroll": 60,
+   "price": 60,
+   "limit": 268
+  },
+  {
+   "internal": 9,
+   "fam": 3,
+   "goal": 180,
+   "reroll": 60,
+   "price": 60,
+   "limit": 270
+  },
+  {
+   "internal": 9,
+   "fam": 3,
+   "goal": 181,
+   "reroll": 60,
+   "price": 60,
+   "limit": 271
+  },
+  {
+   "internal": 9,
+   "fam": 3,
+   "goal": 182,
+   "reroll": 60,
+   "price": 60,
+   "limit": 273
+  },
+  {
+   "internal": 9,
+   "fam": 3,
+   "goal": 183,
+   "reroll": 60,
+   "price": 60,
+   "limit": 274
+  },
+  {
+   "internal": 9,
+   "fam": 3,
+   "goal": 184,
+   "reroll": 60,
+   "price": 60,
+   "limit": 276
+  },
+  {
+   "internal": 9,
+   "fam": 3,
+   "goal": 185,
+   "reroll": 60,
+   "price": 60,
+   "limit": 277
+  },
+  {
+   "internal": 10,
+   "fam": 3,
+   "goal": 203,
+   "reroll": 60,
+   "price": 60,
+   "limit": 304
+  },
+  {
+   "internal": 10,
+   "fam": 3,
+   "goal": 204,
+   "reroll": 60,
+   "price": 60,
+   "limit": 306
+  },
+  {
+   "internal": 10,
+   "fam": 3,
+   "goal": 205,
+   "reroll": 60,
+   "price": 60,
+   "limit": 307
+  },
+  {
+   "internal": 10,
+   "fam": 3,
+   "goal": 206,
+   "reroll": 60,
+   "price": 60,
+   "limit": 309
+  },
+  {
+   "internal": 10,
+   "fam": 3,
+   "goal": 207,
+   "reroll": 60,
+   "price": 60,
+   "limit": 310
+  },
+  {
+   "internal": 10,
+   "fam": 3,
+   "goal": 208,
+   "reroll": 60,
+   "price": 60,
+   "limit": 312
+  },
+  {
+   "internal": 10,
+   "fam": 3,
+   "goal": 209,
+   "reroll": 60,
+   "price": 60,
+   "limit": 313
+  },
+  {
+   "internal": 10,
+   "fam": 3,
+   "goal": 210,
+   "reroll": 60,
+   "price": 60,
+   "limit": 315
+  },
+  {
+   "internal": 10,
+   "fam": 3,
+   "goal": 211,
+   "reroll": 60,
+   "price": 60,
+   "limit": 316
+  },
+  {
+   "internal": 11,
+   "fam": 3,
+   "goal": 230,
+   "reroll": 60,
+   "price": 60,
+   "limit": 345
+  },
+  {
+   "internal": 11,
+   "fam": 3,
+   "goal": 231,
+   "reroll": 60,
+   "price": 60,
+   "limit": 346
+  },
+  {
+   "internal": 11,
+   "fam": 3,
+   "goal": 232,
+   "reroll": 60,
+   "price": 60,
+   "limit": 348
+  },
+  {
+   "internal": 11,
+   "fam": 3,
+   "goal": 233,
+   "reroll": 60,
+   "price": 60,
+   "limit": 349
+  },
+  {
+   "internal": 11,
+   "fam": 3,
+   "goal": 234,
+   "reroll": 60,
+   "price": 60,
+   "limit": 351
+  },
+  {
+   "internal": 11,
+   "fam": 3,
+   "goal": 235,
+   "reroll": 60,
+   "price": 60,
+   "limit": 352
+  },
+  {
+   "internal": 11,
+   "fam": 3,
+   "goal": 236,
+   "reroll": 60,
+   "price": 60,
+   "limit": 354
+  },
+  {
+   "internal": 11,
+   "fam": 3,
+   "goal": 237,
+   "reroll": 60,
+   "price": 60,
+   "limit": 355
+  },
+  {
+   "internal": 11,
+   "fam": 3,
+   "goal": 238,
+   "reroll": 60,
+   "price": 60,
+   "limit": 357
+  },
+  {
+   "internal": 12,
+   "fam": 3,
+   "goal": 258,
+   "reroll": 60,
+   "price": 60,
+   "limit": 387
+  }
+ ],
+ "patterns": [
+  {
+   "strong": 1,
+   "weak": 2,
+   "weight": 45
+  },
+  {
+   "strong": 2,
+   "weak": 1,
+   "weight": 45
+  },
+  {
+   "strong": 0,
+   "weak": 3,
+   "weight": 5
+  },
+  {
+   "strong": 3,
+   "weak": 0,
+   "weight": 5
+  }
+ ],
+ "hard_ignore": [
+  6
+ ],
+ "hard_combo": {
+  "6": 2.0
+ },
+ "fam": {
+  "1": {
+   "single": [
+    {
+     "skills": [
+      1
+     ],
+     "weight": 2.0,
+     "scaling": 0,
+     "cost": 100,
+     "random": false
+    },
+    {
+     "skills": [
+      3
+     ],
+     "weight": 0.5,
+     "scaling": 0,
+     "cost": 50,
+     "random": false
+    },
+    {
+     "skills": [
+      4
+     ],
+     "weight": 2.0,
+     "scaling": 0,
+     "cost": 100,
+     "random": false
+    },
+    {
+     "skills": [
+      5
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 50,
+     "random": false
+    },
+    {
+     "skills": [
+      7
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 100,
+     "random": false
+    }
+   ],
+   "pair": [],
+   "pair_chance": 0.0
+  },
+  "2": {
+   "single": [
+    {
+     "skills": [
+      1
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 100,
+     "random": false
+    },
+    {
+     "skills": [
+      3
+     ],
+     "weight": 0.5,
+     "scaling": 0,
+     "cost": 50,
+     "random": false
+    },
+    {
+     "skills": [
+      8
+     ],
+     "weight": 1.5,
+     "scaling": 0,
+     "cost": 100,
+     "random": false
+    },
+    {
+     "skills": [
+      19
+     ],
+     "weight": 1.5,
+     "scaling": 0,
+     "cost": 200,
+     "random": false
+    },
+    {
+     "skills": [
+      9
+     ],
+     "weight": 1.5,
+     "scaling": 0,
+     "cost": 200,
+     "random": false
+    },
+    {
+     "skills": [
+      5
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 50,
+     "random": false
+    },
+    {
+     "skills": [
+      7
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 100,
+     "random": false
+    }
+   ],
+   "pair": [
+    {
+     "skills": [
+      8,
+      9
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 210,
+     "random": false
+    },
+    {
+     "skills": [
+      1,
+      19
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 210,
+     "random": false
+    },
+    {
+     "skills": [
+      8,
+      7
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 210,
+     "random": false
+    },
+    {
+     "skills": [
+      8,
+      1
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 140,
+     "random": false
+    },
+    {
+     "skills": [
+      3,
+      19
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 175,
+     "random": false
+    },
+    {
+     "skills": [],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 0,
+     "random": true
+    }
+   ],
+   "pair_chance": 0.4
+  },
+  "3": {
+   "single": [
+    {
+     "skills": [
+      2
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 100,
+     "random": false
+    },
+    {
+     "skills": [
+      8
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 100,
+     "random": false
+    },
+    {
+     "skills": [
+      9
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 200,
+     "random": false
+    },
+    {
+     "skills": [
+      11
+     ],
+     "weight": 1.5,
+     "scaling": 0,
+     "cost": 200,
+     "random": false
+    },
+    {
+     "skills": [
+      12
+     ],
+     "weight": 1.5,
+     "scaling": 0,
+     "cost": 200,
+     "random": false
+    },
+    {
+     "skills": [
+      19
+     ],
+     "weight": 1.5,
+     "scaling": 0,
+     "cost": 200,
+     "random": false
+    },
+    {
+     "skills": [
+      13
+     ],
+     "weight": 1.5,
+     "scaling": 0,
+     "cost": 200,
+     "random": false
+    },
+    {
+     "skills": [
+      6
+     ],
+     "weight": 2.0,
+     "scaling": 0,
+     "cost": 200,
+     "random": false
+    },
+    {
+     "skills": [
+      14
+     ],
+     "weight": 1.0,
+     "scaling": 2,
+     "cost": 300,
+     "random": false
+    },
+    {
+     "skills": [
+      5
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 50,
+     "random": false
+    },
+    {
+     "skills": [
+      7
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 100,
+     "random": false
+    }
+   ],
+   "pair": [
+    {
+     "skills": [
+      2,
+      12
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 210,
+     "random": false
+    },
+    {
+     "skills": [
+      19,
+      11
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 280,
+     "random": false
+    },
+    {
+     "skills": [
+      14,
+      19
+     ],
+     "weight": 1.0,
+     "scaling": 2,
+     "cost": 350,
+     "random": false
+    },
+    {
+     "skills": [
+      14,
+      12
+     ],
+     "weight": 1.0,
+     "scaling": 2,
+     "cost": 350,
+     "random": false
+    },
+    {
+     "skills": [
+      14,
+      9
+     ],
+     "weight": 1.0,
+     "scaling": 2,
+     "cost": 350,
+     "random": false
+    },
+    {
+     "skills": [
+      13,
+      11
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 280,
+     "random": false
+    },
+    {
+     "skills": [
+      13,
+      6
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 280,
+     "random": false
+    },
+    {
+     "skills": [
+      13,
+      2
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 210,
+     "random": false
+    },
+    {
+     "skills": [],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 0,
+     "random": true
+    }
+   ],
+   "pair_chance": 0.7
+  },
+  "4": {
+   "single": [
+    {
+     "skills": [
+      2
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 100,
+     "random": false
+    },
+    {
+     "skills": [
+      8
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 100,
+     "random": false
+    },
+    {
+     "skills": [
+      9
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 200,
+     "random": false
+    },
+    {
+     "skills": [
+      11
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 200,
+     "random": false
+    },
+    {
+     "skills": [
+      12
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 200,
+     "random": false
+    },
+    {
+     "skills": [
+      19
+     ],
+     "weight": 1.5,
+     "scaling": 0,
+     "cost": 200,
+     "random": false
+    },
+    {
+     "skills": [
+      13
+     ],
+     "weight": 1.5,
+     "scaling": 0,
+     "cost": 200,
+     "random": false
+    },
+    {
+     "skills": [
+      14
+     ],
+     "weight": 1.0,
+     "scaling": 2,
+     "cost": 300,
+     "random": false
+    },
+    {
+     "skills": [
+      15
+     ],
+     "weight": 1.5,
+     "scaling": 0,
+     "cost": 200,
+     "random": false
+    },
+    {
+     "skills": [
+      16
+     ],
+     "weight": 1.5,
+     "scaling": 0,
+     "cost": 200,
+     "random": false
+    },
+    {
+     "skills": [
+      6
+     ],
+     "weight": 2.0,
+     "scaling": 0,
+     "cost": 200,
+     "random": false
+    },
+    {
+     "skills": [
+      17
+     ],
+     "weight": 1.5,
+     "scaling": 0,
+     "cost": 300,
+     "random": false
+    },
+    {
+     "skills": [
+      5
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 50,
+     "random": false
+    },
+    {
+     "skills": [
+      7
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 100,
+     "random": false
+    }
+   ],
+   "pair": [
+    {
+     "skills": [
+      17,
+      11
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 350,
+     "random": false
+    },
+    {
+     "skills": [
+      17,
+      6
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 350,
+     "random": false
+    },
+    {
+     "skills": [
+      17,
+      2
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 280,
+     "random": false
+    },
+    {
+     "skills": [
+      15,
+      19
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 280,
+     "random": false
+    },
+    {
+     "skills": [
+      15,
+      9
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 280,
+     "random": false
+    },
+    {
+     "skills": [
+      15,
+      2
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 210,
+     "random": false
+    },
+    {
+     "skills": [
+      2,
+      12
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 210,
+     "random": false
+    },
+    {
+     "skills": [
+      19,
+      11
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 280,
+     "random": false
+    },
+    {
+     "skills": [
+      14,
+      19
+     ],
+     "weight": 1.0,
+     "scaling": 2,
+     "cost": 350,
+     "random": false
+    },
+    {
+     "skills": [
+      14,
+      12
+     ],
+     "weight": 1.0,
+     "scaling": 2,
+     "cost": 350,
+     "random": false
+    },
+    {
+     "skills": [
+      14,
+      9
+     ],
+     "weight": 1.0,
+     "scaling": 2,
+     "cost": 350,
+     "random": false
+    },
+    {
+     "skills": [
+      13,
+      11
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 280,
+     "random": false
+    },
+    {
+     "skills": [
+      13,
+      6
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 280,
+     "random": false
+    },
+    {
+     "skills": [
+      13,
+      2
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 210,
+     "random": false
+    },
+    {
+     "skills": [],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 0,
+     "random": true
+    }
+   ],
+   "pair_chance": 1.0
+  },
+  "5": {
+   "single": [
+    {
+     "skills": [
+      2
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 100,
+     "random": false
+    },
+    {
+     "skills": [
+      8
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 100,
+     "random": false
+    },
+    {
+     "skills": [
+      9
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 200,
+     "random": false
+    },
+    {
+     "skills": [
+      11
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 200,
+     "random": false
+    },
+    {
+     "skills": [
+      12
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 200,
+     "random": false
+    },
+    {
+     "skills": [
+      19
+     ],
+     "weight": 1.5,
+     "scaling": 0,
+     "cost": 200,
+     "random": false
+    },
+    {
+     "skills": [
+      13
+     ],
+     "weight": 1.5,
+     "scaling": 0,
+     "cost": 200,
+     "random": false
+    },
+    {
+     "skills": [
+      14
+     ],
+     "weight": 1.0,
+     "scaling": 2,
+     "cost": 300,
+     "random": false
+    },
+    {
+     "skills": [
+      15
+     ],
+     "weight": 1.5,
+     "scaling": 0,
+     "cost": 200,
+     "random": false
+    },
+    {
+     "skills": [
+      16
+     ],
+     "weight": 1.5,
+     "scaling": 0,
+     "cost": 200,
+     "random": false
+    },
+    {
+     "skills": [
+      6
+     ],
+     "weight": 2.0,
+     "scaling": 0,
+     "cost": 200,
+     "random": false
+    },
+    {
+     "skills": [
+      17
+     ],
+     "weight": 1.5,
+     "scaling": 0,
+     "cost": 300,
+     "random": false
+    },
+    {
+     "skills": [
+      5
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 50,
+     "random": false
+    },
+    {
+     "skills": [
+      7
+     ],
+     "weight": 1.0,
+     "scaling": 0,
+     "cost": 100,
+     "random": false
+    }
+   ],
+   "pair": [],
+   "pair_chance": 0.0
+  }
+ },
+ "fam_conditions": {
+  "1": {
+   "enabled": true,
+   "specials": 0,
+   "required": [],
+   "percent": 0
+  },
+  "2": {
+   "enabled": true,
+   "specials": 0,
+   "required": [],
+   "percent": 0
+  },
+  "3": {
+   "enabled": true,
+   "specials": 0,
+   "required": [],
+   "percent": 0
+  },
+  "4": {
+   "enabled": true,
+   "specials": 0,
+   "required": [],
+   "percent": 0
+  },
+  "5": {
+   "enabled": false,
+   "specials": 1,
+   "required": [],
+   "percent": 0
+  },
+  "6": {
+   "enabled": true,
+   "specials": 0,
+   "required": [
+    120
+   ],
+   "percent": 50
+  },
+  "7": {
+   "enabled": true,
+   "specials": 2,
+   "required": [],
+   "percent": 0
+  },
+  "8": {
+   "enabled": true,
+   "specials": 0,
+   "required": [],
+   "percent": 0
+  },
+  "9": {
+   "enabled": true,
+   "specials": 0,
+   "required": [],
+   "percent": 0
+  },
+  "10": {
+   "enabled": false,
+   "specials": 0,
+   "required": [],
+   "percent": 0
+  },
+  "11": {
+   "enabled": true,
+   "specials": 0,
+   "required": [],
+   "percent": 0
+  },
+  "12": {
+   "enabled": true,
+   "specials": 0,
+   "required": [],
+   "percent": 0
+  },
+  "13": {
+   "enabled": true,
+   "specials": 0,
+   "required": [],
+   "percent": 0
+  },
+  "14": {
+   "enabled": true,
+   "specials": 0,
+   "required": [],
+   "percent": 0
+  },
+  "15": {
+   "enabled": true,
+   "specials": 0,
+   "required": [],
+   "percent": 0
+  },
+  "16": {
+   "enabled": false,
+   "specials": 0,
+   "required": [],
+   "percent": 0
+  },
+  "17": {
+   "enabled": true,
+   "specials": 0,
+   "required": [],
+   "percent": 0
+  },
+  "18": {
+   "enabled": true,
+   "specials": 0,
+   "required": [],
+   "percent": 0
+  },
+  "19": {
+   "enabled": true,
+   "specials": 0,
+   "required": [],
+   "percent": 0
+  }
+ },
+ "drinks": {
+  "10": {
+   "degree": 1,
+   "transform": false,
+   "special": false,
+   "gift": 0,
+   "tp": 1,
+   "draws": {
+    "1": 70,
+    "2": 20,
+    "3": 10
+   }
+  },
+  "20": {
+   "degree": 5,
+   "transform": false,
+   "special": false,
+   "gift": 0,
+   "tp": 1,
+   "draws": {
+    "1": 70,
+    "2": 20,
+    "3": 10
+   }
+  },
+  "30": {
+   "degree": -3,
+   "transform": true,
+   "special": false,
+   "gift": 0,
+   "tp": 1,
+   "draws": {
+    "1": 70,
+    "2": 20,
+    "3": 10
+   }
+  },
+  "40": {
+   "degree": 9,
+   "transform": true,
+   "special": false,
+   "gift": 0,
+   "tp": 2,
+   "draws": {
+    "1": 70,
+    "2": 20,
+    "3": 10
+   }
+  },
+  "50": {
+   "degree": 1,
+   "transform": false,
+   "special": true,
+   "gift": 8,
+   "tp": 2,
+   "draws": {
+    "1": 70,
+    "2": 20,
+    "3": 10
+   }
+  },
+  "60": {
+   "degree": 1,
+   "transform": false,
+   "special": true,
+   "gift": 5,
+   "tp": 2,
+   "draws": {
+    "1": 70,
+    "2": 20,
+    "3": 10
+   }
+  },
+  "70": {
+   "degree": 1,
+   "transform": false,
+   "special": true,
+   "gift": 9,
+   "tp": 3,
+   "draws": {
+    "1": 70,
+    "2": 20,
+    "3": 10
+   }
+  },
+  "80": {
+   "degree": 5,
+   "transform": false,
+   "special": true,
+   "gift": 6,
+   "tp": 0,
+   "draws": {
+    "1": 70,
+    "2": 20,
+    "3": 10
+   }
+  },
+  "90": {
+   "degree": 5,
+   "transform": false,
+   "special": true,
+   "gift": 4,
+   "tp": 2,
+   "draws": {
+    "1": 70,
+    "2": 20,
+    "3": 10
+   }
+  },
+  "100": {
+   "degree": 5,
+   "transform": false,
+   "special": true,
+   "gift": 10,
+   "tp": 3,
+   "draws": {
+    "1": 70,
+    "2": 20,
+    "3": 10
+   }
+  },
+  "110": {
+   "degree": 5,
+   "transform": false,
+   "special": true,
+   "gift": 7,
+   "tp": 3,
+   "draws": {
+    "1": 70,
+    "2": 20,
+    "3": 10
+   }
+  },
+  "120": {
+   "degree": null,
+   "transform": true,
+   "special": true,
+   "gift": 0,
+   "tp": 3,
+   "draws": {
+    "1": 70,
+    "2": 20,
+    "3": 10
+   }
+  }
+ },
+ "skills": {
+  "1": {
+   "thresholds": [
+    1,
+    13,
+    25,
+    37
+   ],
+   "relative": false,
+   "decay": 1.0,
+   "weight": 70,
+   "effects": [
+    {
+     "extra_check": 0
+    },
+    {
+     "extra_check": 30
+    },
+    {
+     "extra_check": 60
+    },
+    {
+     "extra_check": 90
+    }
+   ]
+  },
+  "2": {
+   "thresholds": [
+    2,
+    14,
+    26,
+    38
+   ],
+   "relative": false,
+   "decay": 0.7,
+   "weight": 20,
+   "effects": [
+    {},
+    {
+     "half": 10
+    },
+    {
+     "half": 25
+    },
+    {
+     "half": 50
+    }
+   ]
+  },
+  "3": {
+   "thresholds": [
+    2,
+    14,
+    26,
+    38
+   ],
+   "relative": false,
+   "decay": 0.7,
+   "weight": 10,
+   "effects": [
+    {},
+    {},
+    {},
+    {}
+   ]
+  },
+  "4": {
+   "thresholds": [
+    10,
+    22,
+    34,
+    46
+   ],
+   "relative": false,
+   "decay": 1.0,
+   "weight": 0,
+   "effects": [
+    {
+     "multiply": 2
+    },
+    {
+     "multiply": 3
+    },
+    {
+     "multiply": 4
+    },
+    {
+     "multiply": 5
+    }
+   ]
+  },
+  "5": {
+   "thresholds": [
+    10,
+    22,
+    34,
+    46
+   ],
+   "relative": false,
+   "decay": 1.0,
+   "weight": 0,
+   "effects": [
+    {
+     "clock": 50
+    },
+    {
+     "clock": 70
+    },
+    {
+     "clock": 90
+    },
+    {
+     "clock": 100
+    }
+   ]
+  },
+  "6": {
+   "thresholds": [
+    2,
+    14,
+    26,
+    38
+   ],
+   "relative": false,
+   "decay": 1.0,
+   "weight": 0,
+   "effects": [
+    {},
+    {
+     "draw_chance": 50,
+     "draw_count": 1
+    },
+    {
+     "draw_chance": 100,
+     "draw_count": 1
+    },
+    {
+     "draw_chance": 100,
+     "draw_count": 2
+    }
+   ]
+  },
+  "7": {
+   "thresholds": [
+    1,
+    13,
+    25,
+    37
+   ],
+   "relative": false,
+   "decay": 1.0,
+   "weight": 0,
+   "effects": [
+    {
+     "liver": -1
+    },
+    {
+     "liver": -2
+    },
+    {
+     "liver": -3
+    },
+    {
+     "liver": -4
+    }
+   ]
+  },
+  "8": {
+   "thresholds": [
+    2,
+    14,
+    26,
+    38
+   ],
+   "relative": false,
+   "decay": 1.0,
+   "weight": 0,
+   "effects": [
+    {
+     "speed": 100
+    },
+    {
+     "speed": 50
+    },
+    {
+     "speed": 25
+    },
+    {
+     "speed": 10
+    }
+   ]
+  },
+  "9": {
+   "thresholds": [
+    -4,
+    -3,
+    -2,
+    -1
+   ],
+   "relative": true,
+   "decay": 1.0,
+   "weight": 0,
+   "effects": [
+    {
+     "keep_checks": 0
+    },
+    {
+     "keep_checks": 1
+    },
+    {
+     "keep_checks": 2
+    },
+    {
+     "keep_checks": 3
+    }
+   ]
+  },
+  "10": {
+   "thresholds": [
+    2,
+    14,
+    26,
+    38
+   ],
+   "relative": false,
+   "decay": 1.0,
+   "weight": 0,
+   "effects": [
+    {},
+    {
+     "draw_chance": 25,
+     "draw_count": 1
+    },
+    {
+     "draw_chance": 50,
+     "draw_count": 1
+    },
+    {
+     "draw_chance": 100,
+     "draw_count": 1
+    }
+   ]
+  }
+ },
+ "souls": {
+  "SOULS_COMMON_BLESSED01": {
+   "cost": 50,
+   "weight": 1,
+   "category": 1,
+   "appear": 0,
+   "series": "",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [],
+   "rank": 0,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": -3,
+   "draws": 1,
+   "candidates": {
+    "1": 1,
+    "2": 1,
+    "3": 1
+   },
+   "boost": {}
+  },
+  "SOULS_COMMON_DRUNKARD01": {
+   "cost": 50,
+   "weight": 1,
+   "category": 1,
+   "appear": 0,
+   "series": "",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [],
+   "rank": 0,
+   "income": 1.0,
+   "temporary_limit": 6,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_COMMON_ENVY05": {
+   "cost": 50,
+   "weight": 1,
+   "category": 1,
+   "appear": 0,
+   "series": "",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_ENVY04"
+   ],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [],
+   "rank": 0,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {
+    "100": 2.0
+   }
+  },
+  "SOULS_COMMON_GLUTTONY05": {
+   "cost": 50,
+   "weight": 1,
+   "category": 1,
+   "appear": 0,
+   "series": "",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_GLUTTONY04"
+   ],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [],
+   "rank": 0,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {
+    "110": 2.0
+   }
+  },
+  "SOULS_COMMON_GREED05": {
+   "cost": 50,
+   "weight": 1,
+   "category": 1,
+   "appear": 0,
+   "series": "",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_GREED04"
+   ],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [],
+   "rank": 0,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {
+    "90": 2.0
+   }
+  },
+  "SOULS_COMMON_LUST05": {
+   "cost": 50,
+   "weight": 1,
+   "category": 1,
+   "appear": 0,
+   "series": "",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_LUST04"
+   ],
+   "tip": "LustSoul",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [],
+   "rank": 0,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {
+    "70": 2.0
+   }
+  },
+  "SOULS_COMMON_MISER01": {
+   "cost": 50,
+   "weight": 1,
+   "category": 1,
+   "appear": 0,
+   "series": "",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [],
+   "rank": 0,
+   "income": 2.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_COMMON_PRIDE05": {
+   "cost": 50,
+   "weight": 1,
+   "category": 1,
+   "appear": 0,
+   "series": "",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_PRIDE04"
+   ],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [],
+   "rank": 0,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {
+    "50": 2.0
+   }
+  },
+  "SOULS_COMMON_REJECTION01": {
+   "cost": 50,
+   "weight": 1,
+   "category": 1,
+   "appear": 0,
+   "series": "",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [],
+   "rank": 0,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 1,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_COMMON_SLOTH05": {
+   "cost": 50,
+   "weight": 1,
+   "category": 1,
+   "appear": 0,
+   "series": "",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_SLOTH04"
+   ],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [],
+   "rank": 0,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {
+    "60": 2.0
+   }
+  },
+  "SOULS_COMMON_WRATH05": {
+   "cost": 50,
+   "weight": 1,
+   "category": 1,
+   "appear": 0,
+   "series": "",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_WRATH04"
+   ],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [],
+   "rank": 0,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {
+    "80": 2.0
+   }
+  },
+  "SOULS_SPECIAL_GOLD01": {
+   "cost": 0,
+   "weight": 1,
+   "category": 2,
+   "appear": 0,
+   "series": "",
+   "minimum": 2,
+   "levels": [
+    2
+   ],
+   "wins": 3,
+   "specials": 0,
+   "need": [],
+   "tip": "",
+   "guaranteed": true,
+   "spots": [
+    "WallMirror"
+   ],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 1,
+   "unlocks": [],
+   "upgrades": [],
+   "rank": 0,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_SPECIAL_SILVER01": {
+   "cost": 0,
+   "weight": 1,
+   "category": 2,
+   "appear": 0,
+   "series": "",
+   "minimum": 1,
+   "levels": [
+    1
+   ],
+   "wins": 3,
+   "specials": 0,
+   "need": [],
+   "tip": "",
+   "guaranteed": true,
+   "spots": [
+    "WallMirror"
+   ],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 1,
+   "unlocks": [],
+   "upgrades": [],
+   "rank": 0,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_CHARITY01": {
+   "cost": 50,
+   "weight": 10,
+   "category": 0,
+   "appear": 0,
+   "series": "Virtue",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 5,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [],
+   "rank": 0,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_COURAGE01": {
+   "cost": 50,
+   "weight": 10,
+   "category": 0,
+   "appear": 0,
+   "series": "Virtue",
+   "minimum": 5,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 5,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [],
+   "rank": 0,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_DAREKA01": {
+   "cost": 50,
+   "weight": 10,
+   "category": 0,
+   "appear": 0,
+   "series": "Dareka",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [
+    1,
+    2,
+    3
+   ],
+   "rank": 1,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_DAREKA02": {
+   "cost": 50,
+   "weight": 10,
+   "category": 0,
+   "appear": 0,
+   "series": "Dareka",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_DAREKA01"
+   ],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [
+    1,
+    2,
+    3
+   ],
+   "rank": 2,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_DAREKA03": {
+   "cost": 50,
+   "weight": 10,
+   "category": 0,
+   "appear": 0,
+   "series": "Dareka",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_DAREKA02"
+   ],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [
+    1,
+    2,
+    3
+   ],
+   "rank": 3,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_ENVY01": {
+   "cost": 50,
+   "weight": 5,
+   "category": 0,
+   "appear": 0,
+   "series": "Envy",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 4,
+   "need": [],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [
+    100
+   ],
+   "upgrades": [],
+   "rank": 0,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_ENVY02": {
+   "cost": 50,
+   "weight": 5,
+   "category": 0,
+   "appear": 0,
+   "series": "Envy",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_ENVY01"
+   ],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [
+    10
+   ],
+   "rank": 1,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_ENVY03": {
+   "cost": 50,
+   "weight": 5,
+   "category": 0,
+   "appear": 0,
+   "series": "Envy",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_ENVY02"
+   ],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [
+    10
+   ],
+   "rank": 2,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_ENVY04": {
+   "cost": 50,
+   "weight": 5,
+   "category": 0,
+   "appear": 0,
+   "series": "Envy",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_ENVY03"
+   ],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [
+    10
+   ],
+   "rank": 3,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_FAITH01": {
+   "cost": 50,
+   "weight": 10,
+   "category": 0,
+   "appear": 0,
+   "series": "Virtue",
+   "minimum": 3,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 5,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [],
+   "rank": 0,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_GLUTTONY01": {
+   "cost": 50,
+   "weight": 10,
+   "category": 0,
+   "appear": 0,
+   "series": "Gluttony",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [
+    110
+   ],
+   "upgrades": [],
+   "rank": 0,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_GLUTTONY02": {
+   "cost": 50,
+   "weight": 10,
+   "category": 0,
+   "appear": 0,
+   "series": "Gluttony",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_GLUTTONY01"
+   ],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [
+    7
+   ],
+   "rank": 1,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_GLUTTONY03": {
+   "cost": 50,
+   "weight": 10,
+   "category": 0,
+   "appear": 0,
+   "series": "Gluttony",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_GLUTTONY02"
+   ],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [
+    7
+   ],
+   "rank": 2,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_GLUTTONY04": {
+   "cost": 50,
+   "weight": 10,
+   "category": 0,
+   "appear": 0,
+   "series": "Gluttony",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_GLUTTONY03"
+   ],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [
+    7
+   ],
+   "rank": 3,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_GREED01": {
+   "cost": 50,
+   "weight": 15,
+   "category": 0,
+   "appear": 0,
+   "series": "Greed",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [
+    90
+   ],
+   "upgrades": [],
+   "rank": 0,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_GREED02": {
+   "cost": 50,
+   "weight": 15,
+   "category": 0,
+   "appear": 0,
+   "series": "Greed",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_GREED01"
+   ],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [
+    4
+   ],
+   "rank": 1,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_GREED03": {
+   "cost": 50,
+   "weight": 15,
+   "category": 0,
+   "appear": 0,
+   "series": "Greed",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_GREED02"
+   ],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [
+    4
+   ],
+   "rank": 2,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_GREED04": {
+   "cost": 50,
+   "weight": 15,
+   "category": 0,
+   "appear": 0,
+   "series": "Greed",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_GREED03"
+   ],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [
+    4
+   ],
+   "rank": 3,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_HOPE01": {
+   "cost": 50,
+   "weight": 10,
+   "category": 0,
+   "appear": 0,
+   "series": "Virtue",
+   "minimum": 2,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 5,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [],
+   "rank": 0,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_ICE01": {
+   "cost": 10,
+   "weight": 1,
+   "category": 0,
+   "appear": 1,
+   "series": "",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [],
+   "tip": "",
+   "guaranteed": true,
+   "spots": [
+    "ToiletMirror"
+   ],
+   "replaces": [],
+   "limit": 5,
+   "free": 1,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [],
+   "rank": 0,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_ICE02": {
+   "cost": 10,
+   "weight": 1,
+   "category": 0,
+   "appear": 1,
+   "series": "",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_ICE01"
+   ],
+   "tip": "",
+   "guaranteed": true,
+   "spots": [
+    "ToiletMirror"
+   ],
+   "replaces": [],
+   "limit": 8,
+   "free": 1,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [],
+   "rank": 0,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_ICE03": {
+   "cost": 10,
+   "weight": 1,
+   "category": 0,
+   "appear": 1,
+   "series": "",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_ICE02"
+   ],
+   "tip": "",
+   "guaranteed": true,
+   "spots": [
+    "ToiletMirror"
+   ],
+   "replaces": [],
+   "limit": 12,
+   "free": 1,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [],
+   "rank": 0,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_JUSTICE01": {
+   "cost": 50,
+   "weight": 10,
+   "category": 0,
+   "appear": 0,
+   "series": "Virtue",
+   "minimum": 4,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 5,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [],
+   "rank": 0,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_LUST01": {
+   "cost": 50,
+   "weight": 5,
+   "category": 0,
+   "appear": 0,
+   "series": "Lust",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [],
+   "tip": "LustSoul",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [
+    70
+   ],
+   "upgrades": [],
+   "rank": 0,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_LUST02": {
+   "cost": 50,
+   "weight": 5,
+   "category": 0,
+   "appear": 0,
+   "series": "Lust",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_LUST01"
+   ],
+   "tip": "LustSoul",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [
+    9
+   ],
+   "rank": 1,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_LUST03": {
+   "cost": 50,
+   "weight": 5,
+   "category": 0,
+   "appear": 0,
+   "series": "Lust",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_LUST02"
+   ],
+   "tip": "LustSoul",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [
+    9
+   ],
+   "rank": 2,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_LUST04": {
+   "cost": 50,
+   "weight": 5,
+   "category": 0,
+   "appear": 0,
+   "series": "Lust",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_LUST03"
+   ],
+   "tip": "LustSoul",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [
+    9
+   ],
+   "rank": 3,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_ORDER01": {
+   "cost": 50,
+   "weight": 10,
+   "category": 0,
+   "appear": 0,
+   "series": "Virtue",
+   "minimum": 5,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 5,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [],
+   "rank": 0,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_PRIDE01": {
+   "cost": 50,
+   "weight": 15,
+   "category": 0,
+   "appear": 0,
+   "series": "Pride",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [
+    50
+   ],
+   "upgrades": [],
+   "rank": 0,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_PRIDE02": {
+   "cost": 50,
+   "weight": 15,
+   "category": 0,
+   "appear": 0,
+   "series": "Pride",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_PRIDE01"
+   ],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [
+    8
+   ],
+   "rank": 1,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_PRIDE03": {
+   "cost": 50,
+   "weight": 15,
+   "category": 0,
+   "appear": 0,
+   "series": "Pride",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_PRIDE02"
+   ],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [
+    8
+   ],
+   "rank": 2,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_PRIDE04": {
+   "cost": 50,
+   "weight": 15,
+   "category": 0,
+   "appear": 0,
+   "series": "Pride",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_PRIDE03"
+   ],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [
+    8
+   ],
+   "rank": 3,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_PRUDENCE01": {
+   "cost": 50,
+   "weight": 10,
+   "category": 0,
+   "appear": 0,
+   "series": "Virtue",
+   "minimum": 4,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 5,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [],
+   "rank": 0,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_SLOTH01": {
+   "cost": 50,
+   "weight": 10,
+   "category": 0,
+   "appear": 0,
+   "series": "Sloth",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [
+    60
+   ],
+   "upgrades": [],
+   "rank": 0,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_SLOTH02": {
+   "cost": 50,
+   "weight": 10,
+   "category": 0,
+   "appear": 0,
+   "series": "Sloth",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_SLOTH01"
+   ],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [
+    5
+   ],
+   "rank": 1,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_SLOTH03": {
+   "cost": 50,
+   "weight": 10,
+   "category": 0,
+   "appear": 0,
+   "series": "Sloth",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_SLOTH02"
+   ],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [
+    5
+   ],
+   "rank": 2,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_SLOTH04": {
+   "cost": 50,
+   "weight": 10,
+   "category": 0,
+   "appear": 0,
+   "series": "Sloth",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_SLOTH03"
+   ],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [
+    5
+   ],
+   "rank": 3,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_WRATH01": {
+   "cost": 50,
+   "weight": 20,
+   "category": 0,
+   "appear": 0,
+   "series": "Wrath",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [
+    80
+   ],
+   "upgrades": [],
+   "rank": 0,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_WRATH02": {
+   "cost": 50,
+   "weight": 20,
+   "category": 0,
+   "appear": 0,
+   "series": "Wrath",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_WRATH01"
+   ],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [
+    6
+   ],
+   "rank": 1,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_WRATH03": {
+   "cost": 50,
+   "weight": 20,
+   "category": 0,
+   "appear": 0,
+   "series": "Wrath",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_WRATH02"
+   ],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [
+    6
+   ],
+   "rank": 2,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  },
+  "SOULS_UNIQUE_WRATH04": {
+   "cost": 50,
+   "weight": 20,
+   "category": 0,
+   "appear": 0,
+   "series": "Wrath",
+   "minimum": 1,
+   "levels": [],
+   "wins": 0,
+   "specials": 0,
+   "need": [
+    "SOULS_UNIQUE_WRATH03"
+   ],
+   "tip": "",
+   "guaranteed": false,
+   "spots": [],
+   "replaces": [],
+   "limit": 0,
+   "free": 0,
+   "hand": 0,
+   "unlocks": [],
+   "upgrades": [
+    6
+   ],
+   "rank": 3,
+   "income": 1.0,
+   "temporary_limit": 0,
+   "temporary_free": 0,
+   "offset": 0,
+   "draws": 0,
+   "candidates": {},
+   "boost": {}
+  }
+ }
+}

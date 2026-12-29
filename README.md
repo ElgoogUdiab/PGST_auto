@@ -2,6 +2,13 @@
 
 在本地通过 stdio MCP 读取《PUKEY GODDESS SHOT TRICK》公开状态，并调用游戏已有的操作。实机支持 Windows x64、游戏 1.0.2.3104、中文界面和 UE4SS 4.0.0。游戏版本变化时需要重新验证读取位置和控件。
 
+|入口|用途|
+|---|---|
+|[mod/](mod/) 与 [pgst_mcp/](pgst_mcp/)|实机 v6 桥接及 stdio 工具|
+|[sim99/](sim99/README.md)|独立的 99 连战模拟器，支持同一组 MCP 工具和 Python 批量接口|
+
+只做离线模拟可直接看[模拟器用法](sim99/README.md)，无需安装游戏或 UE4SS。
+
 ## 安装实机桥接
 
 先退出游戏。准备 64 位 Python 3.12、PowerShell 和 [UE4SS 4.0.0 压缩包](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/UE4SS_v4.0.0.zip)。以下命令都在仓库根目录执行，路径按本机调整。

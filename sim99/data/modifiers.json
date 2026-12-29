@@ -1,0 +1,88 @@
+{
+ "3": {
+  "transform": [
+   {
+    "type": 2,
+    "source": 0,
+    "alcohol": 0,
+    "target": 30,
+    "rate": 30,
+    "unlocked": 0
+   }
+  ],
+  "add": [
+   30
+  ]
+ },
+ "4": {
+  "transform": [
+   {
+    "type": 1,
+    "source": 0,
+    "alcohol": 1,
+    "target": 40,
+    "rate": 20,
+    "unlocked": 0
+   },
+   {
+    "type": 0,
+    "source": 10,
+    "alcohol": 0,
+    "target": 40,
+    "rate": 100,
+    "unlocked": 0
+   }
+  ]
+ },
+ "5": {
+  "scale": 2.0,
+  "ignore": 1
+ },
+ "6": {
+  "transform": [
+   {
+    "type": 0,
+    "source": 20,
+    "alcohol": 0,
+    "target": 120,
+    "rate": 100,
+    "unlocked": 0
+   }
+  ]
+ },
+ "8": {
+  "allowed": [
+   5,
+   9
+  ],
+  "add": [
+   40
+  ]
+ },
+ "9": {
+  "offset": 20
+ },
+ "11": {
+  "transform": [
+   {
+    "type": 1,
+    "source": 0,
+    "alcohol": 1,
+    "target": 40,
+    "rate": 100,
+    "unlocked": 0
+   },
+   {
+    "type": 1,
+    "source": 0,
+    "alcohol": 0,
+    "target": 30,
+    "rate": 100,
+    "unlocked": 0
+   }
+  ]
+ },
+ "19": {
+  "tax": 100
+ }
+}
